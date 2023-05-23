@@ -1,1 +1,3 @@
-Welcome to the wasm-tools wiki!
+WASM Tools Resources
+
+* [Component Model Tooling Compatibility](tooling-compat)
