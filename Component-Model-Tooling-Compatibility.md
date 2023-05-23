@@ -62,8 +62,6 @@ Latest component producer versions on Component Model `0xc` and WASI `b4c8509a`:
 
 In the deprecated [preview2-prototyping](https://github.com/bytecodealliance/preview2-prototyping) repo.
 
-Latest supported Wasmtime release: `e4c04bcfbd11c42c27c28984948d501a3e168121`
-
 ### WASI
 
 * [WIT Definitions](https://github.com/bytecodealliance/preview2-prototyping/tree/e4c04bcfbd11c42c27c28984948d501a3e168121/wit)
