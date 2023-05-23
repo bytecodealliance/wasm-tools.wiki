@@ -1,4 +1,4 @@
-# `0xc` - Component Model
+# `0xc` - Component Model (_02/2023_)
 
 Latest toolchain versions on the `0xc` component model binary version.
 
@@ -52,7 +52,7 @@ Latest component runtime versions on Component Model `0xc` and WASI `b4c8509a`:
 
 Latest component producer versions on Component Model `0xc` and WASI `b4c8509a`:
 
-| Runtime         | Version   |
+| Producer        | Version   |
 |-----------------|-----------|
 | ComponentizeJS  | _Pending_ |
 | cargo-component | _Pending_ |
@@ -80,7 +80,7 @@ Latest component runtime versions on Component Model `0xc` and WASI `e4c04bcf`:
 
 Latest component producer versions on Component Model `0xc` and WASI `e4c04bcf`:
 
-| Runtime         | Version                                                                                                       |
+| Producer        | Version                                                                                                       |
 |-----------------|---------------------------------------------------------------------------------------------------------------|
 | ComponentizeJS  | [0.0.7](https://www.npmjs.com/package/@bytecodealliance/componentize-js/v/0.0.7)                              |
 | cargo-component | [de4f641f](https://github.com/bytecodealliance/cargo-component/tree/de4f641fd3e5dcb094fcaa73b1244ba7b2d59d44) |
