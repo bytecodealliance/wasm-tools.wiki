@@ -8,13 +8,13 @@ Latest [wasm-tools](https://github.com/bytecodealliance/wasm-tools) crates:
 
 | Library       | Version                                                |
 |---------------|--------------------------------------------------------|
-| wasm-compose  | [0.2.15](https://crates.io/crates/wasm-compose/0.2.15) |
-| wasm-encoder  | [0.27.0](https://crates.io/crates/wasm-encoder/0.27.0) |
-| wasm-metadata | [0.6.0](https://crates.io/crates/wasm-metadata/0.6.0)  |
-| wasmparser    | [0.105.0](https://crates.io/crates/wasmparser/0.105.0) |
-| wasmprinter   | [0.2.57](https://crates.io/crates/wasmprinter/0.2.57)  |
-| wat           | [1.0.64](https://crates.io/crates/wat/1.0.64)          |
-| wit-component | [0.9.0](https://crates.io/crates/wit-component/0.9.0)  |
+| wasm-compose  | [0.2.16](https://crates.io/crates/wasm-compose/0.2.16) |
+| wasm-encoder  | [0.28.0](https://crates.io/crates/wasm-encoder/0.28.0) |
+| wasm-metadata | [0.7.0](https://crates.io/crates/wasm-metadata/0.7.0)  |
+| wasmparser    | [0.106.0](https://crates.io/crates/wasmparser/0.106.0) |
+| wasmprinter   | [0.2.58](https://crates.io/crates/wasmprinter/0.2.58)  |
+| wat           | [1.0.65](https://crates.io/crates/wat/1.0.65)          |
+| wit-component | [0.10.0](https://crates.io/crates/wit-component/0.10.0)|
 | wit-parser    | [0.7.1](https://crates.io/crates/wit-parser/0.7.1)     |
 
 ### Guest Bindgen
