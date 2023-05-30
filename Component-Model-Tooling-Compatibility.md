@@ -28,36 +28,6 @@ Latest [wit-bindgen](https://github.com/bytecodealliance/wit-bindgen) guest bind
 | wit-bindgen-rust       | [0.6.0](https://crates.io/crates/wit-bindgen-rust/0.6.0)        |
 | wit-bindgen-teavm-java | [0.6.0](https://crates.io/crates/wit-bindgen-teamvm-java/0.6.0) |
 
-## `b4c8509a` - WASI (_22 May 2023_)
-
-Preview2 has now been moved into the Wasmtime repo, the version can be tracked by the Wasmtime release hash.
-
-Latest supported Wasmtime release: `b4c8509a9d479feda6082d879daee7041a3ca0b9`
-
-### WASI
-
-* [WIT Definitions](https://github.com/bytecodealliance/wasmtime/tree/b4c8509a9d479feda6082d879daee7041a3ca0b9/crates/wasi-preview1-component-adapter/wit)
-* [Release with Preview1 to Preview2 Adapter Binaries](https://github.com/bytecodealliance/wasmtime/releases/tag/dev)
-
-### Runtimes
-
-Latest component runtime versions on Component Model `0xc` and WASI `b4c8509a`:
-
-| Runtime       | Version                                                              |
-|---------------|----------------------------------------------------------------------|
-| wasmtime      | [dev](https://github.com/bytecodealliance/wasmtime/releases/tag/dev) |
-| jco transpile | _Pending_                                                            |
-
-### Component Producers
-
-Latest component producer versions on Component Model `0xc` and WASI `b4c8509a`:
-
-| Producer        | Version   |
-|-----------------|-----------|
-| ComponentizeJS  | _Pending_ |
-| cargo-component | _Pending_ |
-| componentize-py | _Pending_ |
-
 ## `e4c04bcf` - WASI (_18 May 2023_)
 
 In the deprecated [preview2-prototyping](https://github.com/bytecodealliance/preview2-prototyping) repo.
