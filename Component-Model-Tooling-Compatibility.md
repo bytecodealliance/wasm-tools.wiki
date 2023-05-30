@@ -1,4 +1,4 @@
-# `0xc` - Component Model (_02/2023 - Present_)
+# `0xc` - Component Model (_02/2023 - 05/2023_)
 
 Latest toolchain versions on the `0xc` component model binary version.
 
