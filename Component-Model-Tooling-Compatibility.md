@@ -43,7 +43,7 @@ Latest component runtime versions on Component Model `0xc` and WASI `e4c04bcf`:
 
 | Runtime       | Version                                                                   |
 |---------------|---------------------------------------------------------------------------|
-| wasmtime      | [9.0.4](https://github.com/bytecodealliance/wasmtime/releases/tag/v9.0.4) |
+| wasmtime      | _Pending_ |
 | jco transpile | [0.8.0](https://www.npmjs.com/package/@bytecodealliance/jco/v/0.8.0)      |
 
 ### Component Producers
