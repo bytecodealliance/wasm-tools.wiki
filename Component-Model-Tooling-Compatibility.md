@@ -28,14 +28,10 @@ Latest [wit-bindgen](https://github.com/bytecodealliance/wit-bindgen) guest bind
 | wit-bindgen-rust       | [0.7.0](https://crates.io/crates/wit-bindgen-rust/0.7.0)        |
 | wit-bindgen-teavm-java | [0.7.0](https://crates.io/crates/wit-bindgen-teamvm-java/0.7.0) |
 
-## `dev` - WASI (_13 June 2023_)
+## `10.0.1` - Wasmtime WASI (_21 June 2023_)
 
-In the Wasmtime repo tagged as the `dev` release.
-
-### WASI
-
-* [WIT Definitions](https://github.com/bytecodealliance/wasmtime/tree/main/crates/wasi/wit)
-* [Release with Preview1 to Preview2 Adapter Binaries](https://github.com/bytecodealliance/wasmtime/releases/tag/dev)
+* [WIT Definitions](https://github.com/bytecodealliance/wasmtime/tree/v10.0.1/crates/wasi/wit)
+* [Release with Preview1 to Preview2 Adapter Binaries](https://github.com/bytecodealliance/wasmtime/releases/tag/v10.0.1)
 
 ### Runtimes
 
@@ -44,7 +40,7 @@ Latest component runtime versions on Component Model `0xc` and WASI `e4c04bcf`:
 | Runtime       | Version                                                                   |
 |---------------|---------------------------------------------------------------------------|
 | wasmtime      | _Pending_ |
-| jco transpile | [0.8.0](https://www.npmjs.com/package/@bytecodealliance/jco/v/0.8.0)      |
+| jco transpile | [0.9.3](https://www.npmjs.com/package/@bytecodealliance/jco/v/0.9.3)      |
 
 ### Component Producers
 
@@ -52,7 +48,7 @@ Latest component producer versions on Component Model `0xc` and WASI `e4c04bcf`:
 
 | Producer        | Version                                                                                                       |
 |-----------------|---------------------------------------------------------------------------------------------------------------|
-| ComponentizeJS  | _Pending_                                                                                                     |
+| ComponentizeJS  | [0.1.0](https://www.npmjs.com/package/@bytecodealliance/componentize-js/v/0.1.0)                              |
 | cargo-component | [df2eb263](https://github.com/bytecodealliance/cargo-component/tree/df2eb2633fa6d0c234372fb0471b8e9867d135c6) |
 | componentize-py | _Pending_                                                                                                     |
 
